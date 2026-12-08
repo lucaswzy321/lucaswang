@@ -19,7 +19,7 @@ print("Who is the best??!?")
 print(name + "!!")
 ########################################################################
 # Task 3:
-for counter in range(1001):
+for counter in range(10):
     print(counter)
 
 
