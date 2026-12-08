@@ -11,12 +11,12 @@ for count in range(100):
 ########################################################################
 # Task 2:
 # def name ():
-name = "mike"
+name = "ADAM"
 
 for i in name:
     print("Give me a " + i)
 print("Who is the best??!?")
-print("ADAM!!")
+print(name!!")
 ########################################################################
 # Task 3:
 
