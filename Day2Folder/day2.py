@@ -31,7 +31,7 @@ for i in range(2,1001,2):
 
 ########################################################################
 # Task 5:
-for count in range(2, 101, 2):
+for count in range(5, 32, 2):
     print(count)
 
 
