@@ -11,18 +11,10 @@ for count in range(100):
 ########################################################################
 # Task 2:
 # def name ():
-name = "A"
-name2 = "D"
-name3 = "A"
-name4 = "M"
+name = "Adam"
 for i in name:
     print(i)
-for i in name2:
-    print(i)
-for i in name3:
-    print(i)
-for i in name4:
-    print(i)
+
 
 ########################################################################
 # Task 3:
