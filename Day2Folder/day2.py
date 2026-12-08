@@ -11,7 +11,7 @@ for count in range(100):
 ########################################################################
 # Task 2:
 # def name ():
-name = "Adam"
+name = "ADAM"
 
 for i in name:
     print("Give me a " + i)
