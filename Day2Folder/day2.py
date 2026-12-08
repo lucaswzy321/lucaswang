@@ -13,6 +13,8 @@ for count in range(100):
 # def name ():
 name = "A"
 name2 = "D"
+name3 = "A"
+name4 = "M"
 for i in name:
     print(i)
 
