@@ -17,6 +17,8 @@ name3 = "A"
 name4 = "M"
 for i in name:
     print(i)
+for i in name:
+    print(i)
 
 ########################################################################
 # Task 3:
