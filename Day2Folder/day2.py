@@ -4,7 +4,7 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-for count in range(100):
+for count in range(1000000000000000000000000000000):
     print("what is 1+1")
 
 
