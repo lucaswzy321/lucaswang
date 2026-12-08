@@ -14,7 +14,7 @@ for count in range(100):
 name = "Adam"
 
 for i in name:
-    print("Give me a " + "i")
+    print("Give me a " + i)
 
 
 ########################################################################
