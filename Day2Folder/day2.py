@@ -19,7 +19,9 @@ for i in name:
     print(i)
 for i in name2:
     print(i)
-for i in name:
+for i in name3:
+    print(i)
+for i in name4:
     print(i)
 
 ########################################################################
