@@ -79,7 +79,7 @@ user_input = input(str(num_1) + "+" + str(num_2))
 
 if int(user_input) == sum:
     print("tell me what is 86879468766863355438754865454867*78779998654555785")
-else: print
+else: print("you are expelled dont let me see ur face ever again")
 
 ########################################################################
 # Additional exercises:
