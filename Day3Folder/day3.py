@@ -74,5 +74,7 @@ import random
 num__1=random.randint(2003,274839)
 num__2=random.randint(2003,274839)
 
+
+user_input = pr
 ########################################################################
 # Additional exercises:
