@@ -78,7 +78,7 @@ num_2=random.randint(2003,274839)
 user_input = input(str(num_1) + "+" + str(num_2))
 
 if int(user_input) == sum:
-    print
+    print("tell me ")
 
 ########################################################################
 # Additional exercises:
