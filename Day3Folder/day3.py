@@ -34,7 +34,7 @@ print(int(num1) + int(num2))
 
 ########################################################################
 # Task 4:
-num_apples = input("ho")
+num_apples = input("how many apples u wanna buy tell me now")
 
 
 ########################################################################
