@@ -64,10 +64,10 @@ else:
     print("congradulations access denied!")
 ########################################################################
 # Task 7:
-f
 import random
-diceValue = random.randint (1,6)
 
+for counter in range (1,100):
+    diceValue = random.randint(1, 100)
 
 ########################################################################
 # Task 8:
