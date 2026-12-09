@@ -4,9 +4,9 @@ print("hello from day3")
 
 ########################################################################
 # Task 1:
-name = input("What is your name: ")
+name = input("What is your name? ")
 print(name)
-title = input("What is your title: ")
+title = input("What is your title? ")
 print(title)
 command = input("What is your command: ")
 print(command)
