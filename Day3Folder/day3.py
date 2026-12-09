@@ -71,10 +71,11 @@ for counter in range (1,100):
 ########################################################################
 # Task 8:
 import random
-num__1=random.randint(2003,274839)
-num__2=random.randint(2003,274839)
+num_1=random.randint(2003,274839)
+num_2=random.randint(2003,274839)
 
 
-user_input = print("what is" + num__1)
+user_input = print(num_1 + "+" + num_2)
+
 ########################################################################
 # Additional exercises:
