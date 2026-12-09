@@ -64,7 +64,7 @@ else:
     print("congradulations access denied!")
 ########################################################################
 # Task 7:
-
+f
 import random
 diceValue = random.randint (1,6)
 
