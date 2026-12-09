@@ -45,7 +45,8 @@ print("$" + str(int(num_1)*int(num_apples)))
 # Task 5:
 age1 = input("bro how old are you")
 print (age1)
-age2
+age2 = input("sis how old are you")
+print
 ########################################################################
 # Task 6:
 
