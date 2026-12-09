@@ -38,6 +38,7 @@ num_apples = input("how many apples u wanna buy tell me now")
 print(num_apples)
 num_1 = input("how much is one apple?")
 print(num_1)
+
 print(int(num1)*num_apples)
 
 ########################################################################
