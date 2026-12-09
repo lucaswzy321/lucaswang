@@ -22,7 +22,7 @@ print(str(var3))
 
 
 num_pens = 200
-print (name + "bought" + num_pens + "pens")
+print ( + "bought" + num_pens + "pens")
 
 
 ########################################################################
