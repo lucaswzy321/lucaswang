@@ -17,7 +17,7 @@ print (title  + name + " commands the peasants to " + command + "!")
 var1 = 1000
 print(str(var1))
 var2 = 2000
-var3 = int()
+var3 = int(var1 + var2)
 
 
 ########################################################################
