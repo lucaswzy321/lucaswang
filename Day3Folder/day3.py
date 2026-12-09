@@ -10,7 +10,7 @@ title = input("What is your title? ")
 print(title)
 command = input("What is your command? ")
 print(command)
-print (title  + name + " commands the peasants to" + command)
+print (title  + name + " commands the peasants to " + command)
 
 ########################################################################
 # Task 2:
