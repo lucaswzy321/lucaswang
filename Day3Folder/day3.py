@@ -59,7 +59,9 @@ real_password = "die_at_once_LOL"
 user_input = input("what is the password?")
 
 if real_password == user_input:
-    print("access..................")
+    print("access..................gran...granted")
+else:
+    print
 
 ########################################################################
 # Task 7:
