@@ -71,8 +71,8 @@ for counter in range (1,100):
 ########################################################################
 # Task 8:
 import random
-print(random.randint(2003,274839))
-
+num__1=random.randint(2003,274839)
+num__2=random.randint(2003,274839)
 
 ########################################################################
 # Additional exercises:
