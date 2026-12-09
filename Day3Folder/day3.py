@@ -16,7 +16,8 @@ print (title  + name + " commands the peasants to " + command + "!")
 # Task 2:
 var1 = 1000
 print(str(var1))
-va
+var2 = 2000
+var3 = int()
 
 
 ########################################################################
