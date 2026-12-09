@@ -21,7 +21,7 @@ var3 = int(var1 + var2)
 print(str(var3))
 
 name = "peter"
-num_pens = 200
+num_pens = 200 #integer
 print (name + " bought " + str(num_pens) + " pens")
 
 
