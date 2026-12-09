@@ -20,7 +20,7 @@ var2 = 2000
 var3 = int(var1 + var2)
 print(str(var3))
 
-
+str()
 num_pens = 200
 print ( + "bought" + num_pens + "pens")
 
