@@ -62,7 +62,6 @@ if real_password == user_input:
     print("too bad! access..................gran...granted")
 else:
     print("congradulations access denied!")
-
 ########################################################################
 # Task 7:
 
