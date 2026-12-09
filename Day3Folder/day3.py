@@ -54,7 +54,9 @@ else:
     print("eh so sis u older than ur bro ah")
 ########################################################################
 # Task 6:
-real_password = 
+real_password = "die"
+
+user_input = input
 
 
 ########################################################################
