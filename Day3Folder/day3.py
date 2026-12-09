@@ -20,8 +20,7 @@ var2 = 2000
 var3 = int(var1 + var2)
 print(str(var3))
 
-var4 = name
-name = "peter"
+name + "peter"
 num_pens = 200
 print ( + "bought" + num_pens + "pens")
 
