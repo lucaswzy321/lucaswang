@@ -48,7 +48,7 @@ print(age1)
 age2 = input("sis how old are you")
 print(age2)
 
-if int(age1) > int(age2):
+if int(age1) >int(age2):
     print("eh so bro u older than ur sis ah")
 else:
     print("eh so sis u older than ur bro ah")
