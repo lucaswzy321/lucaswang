@@ -27,8 +27,8 @@ print (name + " bought " + str(num_pens) + " pens.")
 
 ########################################################################
 # Task 3:
-num1 = 3289
-num2 = 3579
+num1 = input("num1: ")
+num2 = input
 print(str(num1+num2))
 
 
