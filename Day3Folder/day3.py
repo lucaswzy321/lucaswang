@@ -18,8 +18,7 @@ var1 = 1000
 print(str(var1))
 var2 = 2000
 var3 = int(var1 + var2)
-print(str(var3)
-      )
+print(str(var3))
 
 ########################################################################
 # Task 3:
