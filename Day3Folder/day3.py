@@ -39,7 +39,7 @@ print(num_apples)
 num_1 = input("how much is one apple?")
 print(num_1)
 
-print("$" + int(num1)*int(num_apples))
+print("$" + str(int(num1)*int(num_apples))
 
 ########################################################################
 # Task 5:
