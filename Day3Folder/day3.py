@@ -75,7 +75,7 @@ num_1=random.randint(2003,274839)
 num_2=random.randint(2003,274839)
 
 
-user_input = input(num_1 + "+" + num_2)
+user_input = input(str(num_1) + "+" + num_2)
 
 ########################################################################
 # Additional exercises:
