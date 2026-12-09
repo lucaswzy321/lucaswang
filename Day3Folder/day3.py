@@ -66,7 +66,7 @@ else:
 # Task 7:
 import random
 for counter in range (1,100):
-    diceValue = random.randint(1, 100)
+    print
 
 ########################################################################
 # Task 8:
