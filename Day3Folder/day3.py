@@ -10,6 +10,7 @@ title = input("What is your title? ")
 print(title)
 command = input("What is your command? ")
 print(command)
+print 
 
 ########################################################################
 # Task 2:
